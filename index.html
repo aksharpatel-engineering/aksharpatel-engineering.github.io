@@ -3,14 +3,35 @@
 <head>
 <meta charset="utf-8"/>
 <meta name="viewport" content="width=device-width,initial-scale=1"/>
-<title>Akshar Patel | Manufacturing &amp; Process Engineer</title>
+<title>Akshar Patel | Manufacturing &amp; Process Engineer (PCBA, SMT, Test Automation)</title>
 <meta name="description" content="Akshar Patel, Manufacturing &amp; Process Engineer. Selective soldering cut 7 to 1.5 min, functional test 5 to 1 min, SMT program prep 90 to 10 min. PCBA/SMT, test automation, time studies. Open to relocation across the USA."/>
 <meta property="og:type" content="website"/>
 <meta property="og:url" content="https://aksharpatel-engineering.github.io/"/>
 <meta property="og:title" content="Akshar Patel | Manufacturing &amp; Process Engineer"/>
 <meta property="og:description" content="I take minutes out of production. Selective soldering 7 to 1.5 min, functional test 5 to 1 min, SMT program prep 90 to 10 min."/>
 <meta property="og:image" content="https://aksharpatel-engineering.github.io/og-image.jpg"/>
+<meta property="og:image:width" content="1200"/>
+<meta property="og:image:height" content="630"/>
 <meta name="twitter:card" content="summary_large_image"/>
+<meta name="robots" content="index, follow"/>
+<meta name="author" content="Akshar Patel"/>
+<link rel="canonical" href="https://aksharpatel-engineering.github.io/"/>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='8' fill='%230E6B4E'/%3E%3Ctext x='32' y='43' font-family='Arial' font-weight='800' font-size='28' fill='white' text-anchor='middle'%3EAP%3C/text%3E%3C/svg%3E"/>
+<script type="application/ld+json">
+{
+ "@context":"https://schema.org",
+ "@type":"Person",
+ "name":"Akshar Patel",
+ "jobTitle":"Manufacturing & Process Engineer",
+ "url":"https://aksharpatel-engineering.github.io/",
+ "email":"mailto:aksharpatel092001@gmail.com",
+ "address":{"@type":"PostalAddress","addressLocality":"Medina","addressRegion":"OH","addressCountry":"US"},
+ "alumniOf":[{"@type":"CollegeOrUniversity","name":"Kent State University"},{"@type":"CollegeOrUniversity","name":"Gujarat Technological University"}],
+ "knowsAbout":["Manufacturing engineering","Process engineering","PCBA","SMT","Selective soldering","Functional test automation","Time studies","Labor estimation","Cable and wire harness assembly","DFM","Lean Six Sigma","Python"],
+ "hasCredential":[{"@type":"EducationalOccupationalCredential","name":"Lean Six Sigma Green Belt"},{"@type":"EducationalOccupationalCredential","name":"SolidWorks CSWP"}],
+ "sameAs":["https://www.linkedin.com/in/aksharaerospace/","https://github.com/aksharpatel-engineering"]
+}
+</script>
 <link rel="preconnect" href="https://fonts.googleapis.com"/>
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
 <link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,400..900&family=IBM+Plex+Sans:wght@400;500;600&display=swap" rel="stylesheet"/>
@@ -82,6 +103,14 @@ section{padding:84px 0 0}
 h2.big{font:800 clamp(34px,4.4vw,54px)/1 var(--display);font-stretch:72%;margin:0}
 .sec-head p{margin:6px 0 0;color:var(--muted);max-width:620px}
 
+/* recruiter glance */
+.glance{display:grid;grid-template-columns:280px 1fr;gap:56px}
+.glance dl{margin:0;display:grid;grid-template-columns:1fr 1fr;border-top:2px solid var(--ink)}
+.glance dl div{padding:18px 24px 18px 0;border-bottom:1px solid var(--line)}
+.glance dl div:nth-child(even){padding-left:24px;border-left:1px solid var(--line)}
+.glance dt{font-weight:600;font-size:15px;margin-bottom:4px}
+.glance dd{margin:0;color:#33424C;font-size:16px}
+
 /* projects list */
 .work{border-top:2px solid var(--ink)}
 .job{border-bottom:1px solid var(--line)}
@@ -137,7 +166,9 @@ footer p{margin:0 0 6px;max-width:820px}
 @media (max-width:900px){
   .hero{grid-template-columns:1fr;gap:28px;padding-top:28px}
   .portrait{max-width:220px;order:-1}
-  .sec-head,.xp,.creds{grid-template-columns:1fr;gap:12px}
+  .sec-head,.xp,.creds,.glance{grid-template-columns:1fr;gap:12px}
+  .glance dl{grid-template-columns:1fr}
+  .glance dl div:nth-child(even){padding-left:0;border-left:0}
   .job summary{grid-template-columns:1fr 28px;gap:8px 16px}
   .job summary .short{grid-column:1/-1}
   .job summary .result{grid-column:1/2}
@@ -160,6 +191,7 @@ footer p{margin:0 0 6px;max-width:820px}
   <a class="mark" href="#">Akshar Patel</a>
   <nav aria-label="Sections">
     <a href="#results">Results</a>
+    <a href="#glance">Snapshot</a>
     <a href="#work">Projects</a>
     <a href="#experience">Experience</a>
     <a href="#toolkit">Skills</a>
@@ -176,7 +208,7 @@ footer p{margin:0 0 6px;max-width:820px}
     <div class="btns">
       <a class="btn solid" href="mailto:aksharpatel092001@gmail.com?subject=Opportunity%20for%20Akshar%20Patel">Email me</a>
       <a class="btn" href="https://www.linkedin.com/in/aksharaerospace/">LinkedIn</a>
-      <a class="btn" href="mailto:aksharpatel092001@gmail.com?subject=Resume%20request">Request resume</a>
+      <a class="btn" href="resume.pdf" download="Akshar_Patel_Resume.pdf">Download resume (PDF)</a>
     </div>
     <p class="where">Medina, Ohio. Open to relocation anywhere in the USA.</p>
   </div>
@@ -215,6 +247,18 @@ footer p{margin:0 0 6px;max-width:820px}
   </div>
   <p class="scale" id="scale">Sped up: one second on screen is one minute on the floor.</p>
 </div>
+
+<section class="glance" id="glance" aria-labelledby="glanceTitle">
+  <h2 id="glanceTitle" class="big">For recruiters</h2>
+  <dl>
+    <div><dt>Roles I want</dt><dd>Manufacturing Engineer, Process Engineer, SMT / PCBA Process Engineer, Test &amp; Automation Engineer</dd></div>
+    <div><dt>Industry</dt><dd>Electronics contract manufacturing (PCBA, cable and wire harness). Aerospace background.</dd></div>
+    <div><dt>Experience</dt><dd>Full-time manufacturing engineer since January 2026, plus an MS in Aerospace Engineering and a design internship</dd></div>
+    <div><dt>Location</dt><dd>Medina, Ohio. Open to relocation anywhere in the USA, on-site roles welcome.</dd></div>
+    <div><dt>Strongest at</dt><dd>Releasing equipment to production, cutting cycle time, time studies and estimates, writing software that removes manual steps</dd></div>
+    <div><dt>Get in touch</dt><dd><a href="mailto:aksharpatel092001@gmail.com">aksharpatel092001@gmail.com</a><br/><a href="resume.pdf" download="Akshar_Patel_Resume.pdf">Download my one-page resume</a></dd></div>
+  </dl>
+</section>
 
 <section id="work">
   <div class="sec-head">
